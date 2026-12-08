@@ -10,6 +10,8 @@ playground:
   link: "https://palettetweaker.jacksalici.com/"
   tagline: "Enter a palette, tweak each color and see which ones work, and why."
   emoji: "🎨"
+  how: "/projects/palette-tweaker"
+  howLabel: "Read more"
 kind: development
 ---
 
